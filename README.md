@@ -1,1 +1,1 @@
-Presentation in computer vision course about Contrastive Image-Language Pre-training (CLIP) .
+## Presentation in computer vision course about Contrastive Image-Language Pre-training (CLIP) .
